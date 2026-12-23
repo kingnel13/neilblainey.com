@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Neil Blainey | Real estate in Victoria, BC | Real Broker B.C. Ltd.</title>
-<meta name="description" content="Neil Blainey, real estate in Greater Victoria with Real Broker B.C. Ltd. Text, call or email Neil.">
+<meta name="description" content="Neil Blainey helps people buy and sell homes and condos across Greater Victoria. Real Broker B.C. Ltd. Text 250-508-6345.">
 <link rel="canonical" href="https://neilblainey.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://neilblainey.com/">
 <meta property="og:title" content="Neil Blainey, Real Estate"><meta property="og:description" content="Real estate in Greater Victoria. Real Broker B.C. Ltd.">
@@ -16,14 +16,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
+:root{--slate:#232D35;--slate-2:#2E3A43;--slate-3:#37444E;--unlit:#1A2229;--light:#F2A63B;--light-2:#FFBC57;--concrete:#CFD0CC;--pale:#F0F0ED;--steel:#66706F}
 *{box-sizing:border-box}
-body{margin:0;background:#232D35;color:#fff;font:450 18px/1.5 Archivo,Arial,sans-serif}
+body{margin:0;background:var(--slate);color:#fff;font:450 18px/1.5 Archivo,Arial,sans-serif}
 h1,p{margin:0}a{color:inherit;text-decoration:none}
-.page{position:relative;isolation:isolate;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;gap:48px;padding:40px 56px}
-main{margin:auto 0}
-.big{position:absolute;z-index:-1;right:-4vw;top:-6vh;height:min(124vh,82vw)}
-.big{overflow:visible}.big path{fill:#2E3A43}.big rect{fill:#F2A63B;filter:drop-shadow(0 0 5px rgba(242,166,59,.42));transition:fill .3s,filter .3s;animation:lights 1.5s .5s linear backwards}
-@keyframes lights{0%,30%{fill:#1A2229;filter:none}34%,39%{fill:#C98A33}43%,58%{fill:#1A2229;filter:none}62%{fill:#F2A63B}100%{fill:#F2A63B;filter:drop-shadow(0 0 5px rgba(242,166,59,.42))}}
+.page{position:relative;isolation:isolate;overflow:hidden;min-height:88vh;min-height:88svh;display:flex;flex-direction:column;gap:48px;padding:40px 56px}
+.hi{margin:auto 0}
+.big{position:absolute;z-index:-1;right:-4vw;top:-6vh;height:min(102vh,82vw)}
+.big{overflow:visible}.big path{fill:var(--slate-2)}.big rect{fill:var(--light);filter:drop-shadow(0 0 5px rgba(242,166,59,.42));transition:fill .3s,filter .3s;animation:lights 1.5s .5s linear backwards}
+@keyframes lights{0%,30%{fill:var(--unlit);filter:none}34%,39%{fill:#C98A33}43%,58%{fill:var(--unlit);filter:none}62%{fill:var(--light)}100%{fill:var(--light);filter:drop-shadow(0 0 5px rgba(242,166,59,.42))}}
 @media(prefers-reduced-motion:reduce){.big rect{animation:none}*{transition:none!important}}
 header{display:flex;align-items:center;flex-wrap:wrap}
 .lg{display:inline-flex;align-items:center;gap:.34em;font-size:34px;line-height:1}
@@ -32,32 +33,94 @@ header{display:flex;align-items:center;flex-wrap:wrap}
 h1{font-weight:640;letter-spacing:-.03em;line-height:1;font-size:clamp(50px,7.6vw,116px)}
 .sub{margin-top:22px;font-size:clamp(19px,1.7vw,24px);max-width:26em}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.go a{padding:16px 28px;border-radius:5px;font-weight:650;border:2px solid #fff;background:#232D35}
-.go a:first-child{background:#F2A63B;border-color:#F2A63B;color:#232D35}
+.go a{padding:16px 28px;border-radius:5px;font-weight:650;border:2px solid #fff;background:var(--slate)}
+.go a:first-child{background:var(--light);border-color:var(--light);color:var(--slate)}
 .go a{min-height:60px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .16s ease-out,background-color .16s,border-color .16s,color .16s,box-shadow .16s}
-.go a:active{transform:scale(.97);background:#fff;border-color:#fff;color:#232D35}
-@media(hover:hover){.go a:hover{background:#fff;border-color:#fff;color:#232D35;transform:translateY(-3px)}.go a:first-child:hover{background:#FFBC57;border-color:#FFBC57;box-shadow:0 10px 34px rgba(242,166,59,.38)}.go a:active{transform:scale(.97)}
+.go a:active{transform:scale(.97);background:#fff;border-color:#fff;color:var(--slate)}
+@media(hover:hover){.go a:hover{background:#fff;border-color:#fff;color:var(--slate);transform:translateY(-3px)}.go a:first-child:hover{background:var(--light-2);border-color:var(--light-2);box-shadow:0 10px 34px rgba(242,166,59,.38)}.go a:active{transform:scale(.97)}
 .page:has(.go a:hover) .big rect{fill:#FFC467;filter:drop-shadow(0 0 9px rgba(242,166,59,.75))}}
-.pv{font-size:16px}.pv a{display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+.pv a{display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .bk{display:flex;align-items:center;flex-wrap:wrap;gap:22px 30px;font-size:24px;font-weight:650;margin-left:30px;padding-left:30px;border-left:2px solid #fff}.bk svg{height:68px;width:auto;flex:none}
 @media(max-width:1100px){.big{height:620px;top:-110px;right:-60px}header{gap:22px 0}.bk{display:contents}.bk svg{height:66px;box-sizing:content-box;margin-left:26px;padding-left:26px;border-left:2px solid #fff}.bk span{flex-basis:100%;font-size:24px;font-weight:650}}
-@media(max-width:760px){.page{padding:26px 22px;gap:36px}.big{height:380px;right:-30px;top:-70px}.lg{font-size:25px}.go{flex-direction:column}.go a{text-align:center}main{margin:auto 0 0}.pv{margin-top:-20px}.bk svg{height:48px;margin-left:16px;padding-left:16px}.bk span{font-size:20px}}
+@media(max-width:760px){.page{padding:26px 22px;gap:36px}.big{height:380px;right:-30px;top:-70px}.lg{font-size:25px}.go{flex-direction:column}.go a{text-align:center}.hi{margin:auto 0 0}.bk svg{height:48px;margin-left:16px;padding-left:16px}.bk span{font-size:20px}}
 @media(max-width:359px){.lg{font-size:21px}.bk svg{height:40px;margin-left:12px;padding-left:12px}h1{font-size:42px}.big{height:300px;top:-60px}}
 @media(max-width:760px) and (max-height:760px){.big{height:290px;top:-104px;right:-24px}}
+h2{margin:0;font-weight:640;letter-spacing:-.028em;line-height:1.05;font-size:clamp(34px,3.8vw,52px);text-wrap:balance}
+.in{padding:clamp(56px,8vw,104px) 56px;background:#fff;color:var(--slate)}.in p{max-width:34em}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}.ways h2{font-size:30px;margin-bottom:12px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 56px;align-items:center}
+.offer{background:var(--concrete)}.about{background:var(--pale)}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
+.btn{display:inline-block;padding:16px 28px;border-radius:5px;font-weight:650;background:var(--slate);color:#fff;transition:background-color .16s}
+.btn:hover{background:var(--slate-3)}.btn.lit{background:var(--light);color:var(--slate)}.btn.lit:hover{background:var(--light-2)}
+.ln{padding:10px 0;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.end{background:var(--slate);color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+.ft{display:flex;flex-wrap:wrap;gap:4px 28px;padding:24px 56px;font-size:16px;border-top:1px solid var(--steel)}.ft>*{padding:10px 0}.ft a{text-decoration:underline;text-underline-offset:3px}
+.in a:not(.lit):focus-visible{outline-color:var(--slate)}
+@media(max-width:800px){.ways,.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.in{padding-left:22px;padding-right:22px}.ft{padding:20px 22px}}
+@media(max-width:480px){.btn{width:100%;text-align:center}}
+.reply{margin-top:18px}.go a,.ft a,.in h2{overflow-wrap:anywhere}.go a{max-width:100%}@media(max-width:300px){.go a,.btn{padding-left:10px;padding-right:10px}.in h2{font-size:26px}}
+.in h3{margin:0 0 6px;font-size:21px;font-weight:650;letter-spacing:-.01em;line-height:1.25}
+.terms{grid-column:1/-1;margin:clamp(24px,4vw,48px) 0 0;padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--steel);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+.terms dt{font-weight:650;font-size:21px;line-height:1.25}.terms dd{margin:6px 0 0;max-width:34em}
+.about p+p{margin-top:16px}
+.end.two{display:grid;gap:28px 56px;align-items:start}.end .btn{margin-top:28px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+::selection{background:var(--light);color:var(--slate)}
+@media(min-width:801px){.terms{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media(max-width:760px){.big{height:330px;top:-84px}}
+@media(max-width:359px){.big{height:280px;top:-104px;right:-24px}}
+@media(max-width:800px){.terms{grid-template-columns:minmax(0,1fr)}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Neil Blainey", "url": "https://neilblainey.com/", "image": "https://neilblainey.com/share.png", "telephone": "+1-250-508-6345", "areaServed": "Greater Victoria, British Columbia", "parentOrganization": {"@type": "Organization", "name": "Real Broker B.C. Ltd."}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Neil Blainey", "url": "https://neilblainey.com/", "image": "https://neilblainey.com/share.png", "telephone": "+1-250-508-6345", "areaServed": "Greater Victoria, British Columbia", "parentOrganization": {"@type": "Organization", "name": "Real Broker B.C. Ltd."}, "email": "neil@neilblainey.com", "logo": "https://neilblainey.com/signature-logo.png", "address": {"@type": "PostalAddress", "addressLocality": "Victoria", "addressRegion": "BC", "addressCountry": "CA"}}</script>
 </head>
 <body>
+<main>
 <div class="page">
 <svg class="big" viewBox="0 0 86 100" aria-hidden="true"><path d="M5 0H29A4 4 0 0 1 33 4V96A4 4 0 0 1 29 100H5A5 5 0 0 1 0 95V5A5 5 0 0 1 5 0ZM44 0H60A17 17 0 0 1 77 17V29A17 17 0 0 1 60 46H44A4 4 0 0 1 40 42V4A4 4 0 0 1 44 0ZM44 53H67A19 19 0 0 1 86 72V81A19 19 0 0 1 67 100H44A4 4 0 0 1 40 96V57A4 4 0 0 1 44 53Z" fill="currentColor"/><rect x="51" y="67" width="19" height="19" rx="2.5" fill="#F2A63B"/></svg>
 <header><span class="lg" role="img" aria-label="Neil Blainey"><svg viewBox="0 0 86 100" aria-hidden="true"><path d="M5 0H29A4 4 0 0 1 33 4V96A4 4 0 0 1 29 100H5A5 5 0 0 1 0 95V5A5 5 0 0 1 5 0ZM44 0H60A17 17 0 0 1 77 17V29A17 17 0 0 1 60 46H44A4 4 0 0 1 40 42V4A4 4 0 0 1 44 0ZM44 53H67A19 19 0 0 1 86 72V81A19 19 0 0 1 67 100H44A4 4 0 0 1 40 96V57A4 4 0 0 1 44 53Z" fill="currentColor"/><rect x="51" y="67" width="19" height="19" rx="2.5" fill="#F2A63B"/></svg><span aria-hidden="true"><i>Neil</i><i>Blainey</i></span></span><div class="bk"><svg viewBox="0 0 84 38" role="img" aria-label="Real" fill="#fff"><path d="M0 0V38H84V0H0ZM81.8315 35.787H2.16821V2.21297H81.8315V35.787Z"/><path d="M48.5483 17.804C46.8035 17.804 45.5515 18.1727 44.6084 18.9638C43.6898 19.7348 43.2617 20.7831 43.2617 22.2633C43.2617 23.636 43.593 24.5562 44.3698 25.3394C45.2616 26.2354 46.4984 26.6863 48.2614 26.7576C48.5537 26.7797 48.8843 26.7906 49.2724 26.7906C49.5866 26.7906 49.8903 26.7787 50.1756 26.7549C51.5118 26.6793 52.9996 25.9796 53.8796 25.0139C54.5631 24.2637 54.8641 23.4079 54.8641 22.2386V16.2079C54.8641 14.3947 54.4623 13.1695 53.5907 12.353C52.6764 11.4962 51.2696 11.0972 49.1595 11.0972C47.8844 11.0972 46.9758 11.2387 46.1197 11.5711C45.2317 11.9246 44.4595 12.5256 43.7573 13.4095L43.6773 13.5105L45.2676 15L45.364 14.8673C46.1822 13.7418 47.4005 13.1946 49.0886 13.1946C50.3731 13.1946 51.2874 13.4557 51.8885 13.9927C52.4728 14.5148 52.7547 15.3 52.7547 16.3931V17.8037H48.5486L48.5483 17.804ZM52.7544 21.2052C52.7544 22.8871 52.5111 23.463 52.1428 23.8106C51.4285 24.4915 50.3207 24.8222 48.7533 24.8222C47.5605 24.8222 46.6526 24.6086 46.0545 24.1878C45.4635 23.772 45.1641 23.1383 45.1641 22.3042C45.1641 21.4702 45.4692 20.7755 46.0706 20.3395C46.6714 19.9035 47.5675 19.6741 48.7338 19.6741H52.755V21.2049L52.7544 21.2052Z"/><path d="M65.7216 26.9025V11.1321H63.5091L63.5154 24.7704L56.8455 24.7275L56.7168 24.7265V26.9025H65.7216Z"/><path d="M30.4093 25.6466C31.3236 26.5034 32.7304 26.9025 34.8405 26.9025C36.1156 26.9025 37.0242 26.7609 37.8803 26.4285C38.7683 26.075 39.5405 25.474 40.2427 24.5902L40.3227 24.4892L38.7324 22.9997L38.636 23.1323C37.8178 24.2578 36.5995 24.805 34.9114 24.805C33.6269 24.805 32.7126 24.5439 32.1115 24.007C31.5272 23.4848 31.2453 22.6996 31.2453 21.6065V20.1801H35.4514C37.1962 20.1801 38.4481 19.8193 39.3913 19.0282C40.3102 18.2572 40.738 17.2129 40.738 15.7327C40.738 14.36 40.4067 13.4418 39.6298 12.6586C38.7381 11.7622 37.5013 11.3127 35.7383 11.2414C35.446 11.2193 35.1153 11.2087 34.7273 11.2087C34.4131 11.2087 34.1094 11.2209 33.8241 11.2444C32.4878 11.3196 31 12.0196 30.12 12.9857C29.4366 13.7359 29.1356 14.592 29.1356 15.7611V21.7917C29.1356 23.605 29.5374 24.8301 30.409 25.6466H30.4093ZM31.2456 16.7944C31.2456 15.1125 31.4889 14.5366 31.8572 14.189C32.5715 13.5082 33.6793 13.1774 35.2471 13.1774C36.4399 13.1774 37.3477 13.391 37.9458 13.8118C38.5368 14.2277 38.8362 14.8613 38.8362 15.6954C38.8362 16.5294 38.5311 17.2162 37.9297 17.6522C37.3289 18.0882 36.4328 18.3097 35.2666 18.3097H31.2453V16.7944H31.2456Z"/><path d="M20.491 26.9025L20.4846 13.2293L27.1545 13.2722L27.2832 13.2732V11.1321H18.2784V26.9025H20.491Z"/></svg><span>Real Broker B.C. Ltd.</span></div></header>
-<main>
+<div class="hi">
 <h1>It's nice inside.</h1>
-<p class="sub">Real estate in Greater Victoria. My full site is on its way. Until then, I'm easy to&nbsp;reach.</p>
-<div class="go"><a href="sms:+12505086345">Text 250-508-6345</a><a href="tel:+12505086345">Call</a><a href="mailto:neil@neilblainey.com">Email</a></div>
-</main>
-<p class="pv"><a href="privacy.html">Privacy</a></p>
+<p class="sub">I'm Neil. I grew up in Gordon Head, and I help people buy and sell homes across Greater&nbsp;Victoria.</p>
+<div class="go"><a href="sms:+12505086345">Text 250-508-6345</a><a href="tel:+12505086345">Call</a><a href="mailto:neil@neilblainey.com">neil@neilblainey.com</a></div>
+<p class="reply">I usually text back within the hour.</p>
 </div>
+</div>
+
+<section class="in ways">
+<div><h2>Buying</h2><p>Send me the listing. I'll go through what we can find out about the roof, the drains and the strata, then tell you what I think.</p></div>
+<div><h2>Selling</h2><p>I've helped launch whole buildings: the branding, the marketing, the sales team. Your place gets the same thinking.</p></div>
+<div><h2>Negotiating</h2><p>You tell me what matters most to you. Leave the hard part to me. I'm friendly with everyone, but I work for you.</p></div>
+</section>
+
+<section class="in two offer">
+<h2>Looking at a condo? Send me the strata documents.</h2>
+<div><p>I'll go through them with you and point out what I'd be asking about: the roof, the savings, the big repairs coming up.</p>
+<div class="act"><a class="btn" href="sms:+12505086345">Text Neil 250-508-6345</a><a class="ln" href="mailto:neil@neilblainey.com?subject=Strata%20documents">Or email them to me</a></div></div>
+<dl class="terms">
+<div><dt>Depreciation report</dt><dd>A 30-year look at what the building will need to repair or replace, and what that could cost.</dd></div>
+<div><dt>Contingency reserve fund</dt><dd>The building's savings account for big repairs. I want to know how much is in it, and what it's for.</dd></div>
+<div><dt>Special levy</dt><dd>An extra bill to the owners, often because the savings won't cover a repair.</dd></div>
+<div><dt>Strata minutes</dt><dd>Notes from the owners' and council meetings. This is where the leaks, complaints and upcoming work tend to show up.</dd></div>
+</dl>
+</section>
+
+<section class="in two about">
+<h2>I used to run the projects.</h2>
+<div><p>As a Vice President of Projects, I worked with the developers, oversaw the sales team and worked with the creative agencies on the branding. At Royal Bay, I helped create a 4,000-square-foot presentation centre.</p>
+<p>So when you walk into one with me, I know what it's designed to make you feel. I also know what to ask before you sign.</p></div>
+</section>
+
+<section class="in end two">
+<div><h2>Let's get it done.</h2><a class="btn lit" href="sms:+12505086345">Text 250-508-6345</a></div>
+<ol class="steps">
+<li><h3>You text me.</h3><p>A listing, an address or a question is plenty.</p></li>
+<li><h3>I text back.</h3><p>Usually within the hour.</p></li>
+<li><h3>We make a plan.</h3><p>By text, on the phone or in person, whatever suits you.</p></li>
+</ol>
+</section>
+</main>
+<footer class="ft"><b>Neil Blainey</b><b>Real Broker B.C. Ltd.</b><a href="tel:+12505086345">250-508-6345</a><a href="mailto:neil@neilblainey.com">neil@neilblainey.com</a><a href="privacy.html">Privacy</a></footer>
 </body>
 </html>
